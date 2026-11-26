@@ -1,0 +1,74 @@
+[
+  {
+    "id": "lsec-p1",
+    "type": "asociar_sena",
+    "title": "Reto 1 · Reconoce la seña científica",
+    "prompt": "Pista visual de la seña: «Dos dedos caminando erguidos sobre la palma abierta de la otra mano». ¿Qué concepto representa?",
+    "kidPrompt": "Mira la pista: dos dedos caminan derechitos sobre la otra mano. ¿Qué palabra es?",
+    "termId": "bipedismo",
+    "options": [
+      {
+        "id": "lp1-a",
+        "label": "Bipedismo (caminar en 2 pies)",
+        "pictogramUrl": "/pictograms/bipedismo.svg",
+        "isCorrect": true
+      },
+      {
+        "id": "lp1-b",
+        "label": "Herramienta de piedra",
+        "pictogramUrl": "/pictograms/herramienta-litica.svg",
+        "isCorrect": false,
+        "hintIfWrong": "Pista: piensa qué parte del cuerpo imitan dos dedos dando pasos sobre la palma."
+      },
+      {
+        "id": "lp1-c",
+        "label": "Arco sobre los ojos",
+        "pictogramUrl": "/pictograms/arco-supraorbital.svg",
+        "isCorrect": false,
+        "hintIfWrong": "Pista: el arco supraorbital se señala sobre las cejas; aquí los dedos imitan piernas caminando."
+      }
+    ],
+    "successMessage": "¡Genial! «Bipedismo» se recuerda súper fácil con dos dedos caminando sobre la palma."
+  },
+  {
+    "id": "lsec-p2",
+    "type": "aula_caa",
+    "title": "Reto 2 · Comunicarse en clase sin hablar",
+    "prompt": "Si estás viendo una seña o un fósil 3D y quieres verlo con más calma una vez más, ¿qué tarjeta de seña puedes mostrar?",
+    "kidPrompt": "Si quieres ver la seña una vez más y más despacio, ¿qué tarjeta muestras a tu profe?",
+    "termId": "otra-vez",
+    "options": [
+      {
+        "id": "lp2-a",
+        "label": "Otra vez / Repetir",
+        "pictogramUrl": "/pictograms/otra-vez.svg",
+        "isCorrect": true
+      },
+      {
+        "id": "lp2-b",
+        "label": "Fósil",
+        "pictogramUrl": "/pictograms/fosil.svg",
+        "isCorrect": false,
+        "hintIfWrong": "Pista: «Fósil» es un hueso antiguo. Busca la tarjeta con la flecha circular para pedir repetir."
+      },
+      {
+        "id": "lp2-c",
+        "label": "Hola",
+        "pictogramUrl": "/pictograms/hola.svg",
+        "isCorrect": false,
+        "hintIfWrong": "Pista: «Hola» es para saludar al inicio. Busca la tarjeta de flecha circular para repetir."
+      }
+    ],
+    "successMessage": "¡Excelente! Usar la seña «Otra vez / Repetir» ayuda a aprender a tu propio ritmo."
+  },
+  {
+    "id": "lsec-p3",
+    "type": "deletrear",
+    "title": "Reto 3 · Arma la palabra en Dactilología",
+    "prompt": "Practica el alfabeto manual LSEC: elige las letras en orden para deletrear «FOSIL».",
+    "kidPrompt": "Toca las manos de letras en orden para escribir F - O - S - I - L.",
+    "termId": "fosil",
+    "targetWord": "FOSIL",
+    "successMessage": "¡Lo lograste! Deletreaste F-O-S-I-L usando el alfabeto manual visual."
+  }
+]

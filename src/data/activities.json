@@ -1,0 +1,107 @@
+[
+  {
+    "id": "reto-1-craneo",
+    "order": 1,
+    "kidPrompt": "Mira los dos cráneos de lado («Lateral»). ¿Cómo es el cráneo del Neandertal comparado con Australopithecus?",
+    "prompt": "Observa los dos cráneos en vista «Lateral». ¿Qué rasgo anatómico distingue claramente al cráneo de Homo neanderthalensis frente a Australopithecus afarensis?",
+    "relatedSpecimenIds": ["australopithecus-afarensis", "homo-neanderthalensis"],
+    "targetTrait": "craneo",
+    "options": [
+      {
+        "id": "r1-opt-a",
+        "kidLabel": "Cabeza más grande y borde de hueso grueso sobre los ojos",
+        "label": "Bóveda craneal más amplia y arco supraorbital prominente",
+        "iconName": "scan-eye",
+        "isCorrect": true
+      },
+      {
+        "id": "r1-opt-b",
+        "kidLabel": "Cabeza más pequeña y sin borde sobre los ojos",
+        "label": "Cráneo más pequeño y ausencia total de cejas óseas",
+        "iconName": "minimize-2",
+        "isCorrect": false,
+        "hintIfWrong": "Pista: cambia ambos visores a la vista «Lateral» y compara el tamaño de la bóveda craneal y el reborde sobre los ojos."
+      },
+      {
+        "id": "r1-opt-c",
+        "kidLabel": "Los dos cráneos tienen exactamente la misma forma",
+        "label": "Ambos cráneos tienen exactamente la misma forma y volumen",
+        "iconName": "equal",
+        "isCorrect": false,
+        "hintIfWrong": "Pista: revisa el punto 1 («Bóveda craneal») en ambos especímenes; uno ronda ~430 cm³ y el otro supera ~1.400 cm³."
+      }
+    ],
+    "successMessage": "¡Correcto! Identificaste rasgos anatómicos observables en el registro fósil.",
+    "scientificTakeaway": "Comparar volumen craneal y arco supraorbital muestra diversidad evolutiva entre especies de homininos, sin implicar jerarquías entre personas actuales."
+  },
+  {
+    "id": "reto-2-evidencia",
+    "order": 2,
+    "kidPrompt": "En el cráneo de Australopithecus, ¿cómo sabemos qué parte es fósil real y qué parte es dibujo reconstruido?",
+    "prompt": "En el modelo de Australopithecus afarensis, ¿cómo sabemos qué parte corresponde a evidencia fósil y cuál es una reconstrucción ilustrativa?",
+    "relatedSpecimenIds": ["australopithecus-afarensis"],
+    "targetTrait": "evidencia",
+    "options": [
+      {
+        "id": "r2-opt-a",
+        "kidLabel": "Todo lo que está en 3D siempre es hueso real completo",
+        "label": "Todo modelo 3D en internet siempre es 100 % hueso real sin cambios",
+        "iconName": "alert-triangle",
+        "isCorrect": false,
+        "hintIfWrong": "Pista: los fósiles rara vez se encuentran completos. Mira la nota científica y el punto 3 («Base craneal reconstruida») en Australopithecus."
+      },
+      {
+        "id": "r2-opt-b",
+        "kidLabel": "La ficha y la etiqueta del punto 3 distinguen el fósil real de la base gris reconstruida",
+        "label": "La ficha y la insignia del punto 3 distinguen el fósil real de la base reconstruida en gris",
+        "iconName": "shield-check",
+        "isCorrect": true
+      },
+      {
+        "id": "r2-opt-c",
+        "kidLabel": "Solo se puede saber escuchando un audio",
+        "label": "Solo se puede saber escuchando una narración de audio",
+        "iconName": "eye",
+        "isCorrect": false,
+        "hintIfWrong": "Pista: esta escena funciona 100 % sin audio. Observa las insignias visuales con ícono y etiqueta de cada espécimen."
+      }
+    ],
+    "successMessage": "¡Excelente! Diferenciar fósil real de reconstrucción es clave para el rigor científico.",
+    "scientificTakeaway": "La ciencia señala con transparencia qué partes provienen de evidencia directa y cuáles son inferencias ilustrativas sujetas a revisión."
+  },
+  {
+    "id": "reto-3-herramientas",
+    "order": 3,
+    "kidPrompt": "Mira la piedra tallada («Bifaz achelense»). ¿Qué nos enseña esta herramienta antigua?",
+    "prompt": "Observa el «Bifaz achelense» en el comparador. ¿Por qué esta piedra tallada se clasifica como Artefacto arqueológico y qué evidencia aporta?",
+    "relatedSpecimenIds": ["herramienta-litica", "homo-neanderthalensis"],
+    "targetTrait": "herramientas",
+    "options": [
+      {
+        "id": "r3-opt-a",
+        "kidLabel": "Es un hueso de la boca de un animal antiguo",
+        "label": "Es un hueso fosilizado que pertenecía a la mandíbula de un hominino",
+        "iconName": "bone",
+        "isCorrect": false,
+        "hintIfWrong": "Pista: selecciona «Bifaz achelense» en uno de los paneles y revisa su insignia superior («Artefacto arqueológico») y sus facetas de piedra."
+      },
+      {
+        "id": "r3-opt-b",
+        "kidLabel": "Es una piedra cualquiera rota por el agua del río",
+        "label": "Es una piedra cualquiera rota al azar por el agua de un río",
+        "iconName": "waves",
+        "isCorrect": false,
+        "hintIfWrong": "Pista: observa los puntos 1 y 2 del bifaz; sus filos son simétricos y tienen marcas repetidas de golpes planificados (lascado)."
+      },
+      {
+        "id": "r3-opt-c",
+        "kidLabel": "Fue tallada con manos libres por los dos lados para cortar",
+        "label": "Muestra tallado intencional por ambas caras, evidencia de planificación y uso libre de las manos",
+        "iconName": "hammer",
+        "isCorrect": true
+      }
+    ],
+    "successMessage": "¡Muy bien! Relacionaste el tallado intencional de la piedra con la evidencia tecnológica y el bipedismo.",
+    "scientificTakeaway": "El registro arqueológico (herramientas líticas) complementa al registro fósil óseo para entender cómo vivían y se adaptaban los homininos."
+  }
+]

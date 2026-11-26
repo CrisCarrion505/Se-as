@@ -1,0 +1,132 @@
+[
+  {
+    "id": "caa-hola",
+    "label": "Hola",
+    "category": "responder",
+    "handCue": "Mano abierta cerca de la sien",
+    "movementCue": "Saludo suave hacia afuera",
+    "pictogramUrl": "/pictograms/hola.svg",
+    "glossaryTermId": "hola",
+    "tone": "emerald"
+  },
+  {
+    "id": "caa-entendi",
+    "label": "Sí, entendí",
+    "category": "responder",
+    "handCue": "Asentir + seña cerca de la frente",
+    "movementCue": "Movimiento afirmativo claro",
+    "pictogramUrl": "/pictograms/entendi.svg",
+    "glossaryTermId": "entendi",
+    "tone": "emerald"
+  },
+  {
+    "id": "caa-otra-vez",
+    "label": "Otra vez / Repetir",
+    "category": "responder",
+    "handCue": "Mano en curva sobre palma abierta",
+    "movementCue": "Arco repetido con calma",
+    "pictogramUrl": "/pictograms/otra-vez.svg",
+    "glossaryTermId": "otra-vez",
+    "tone": "amber"
+  },
+  {
+    "id": "caa-pregunta",
+    "label": "Tengo pregunta",
+    "category": "responder",
+    "handCue": "Índice curvado + cejas curiosas",
+    "movementCue": "Trazo corto hacia adelante",
+    "pictogramUrl": "/pictograms/pregunta.svg",
+    "glossaryTermId": "pregunta",
+    "tone": "blue"
+  },
+  {
+    "id": "caa-ayuda",
+    "label": "Necesito ayuda",
+    "category": "responder",
+    "handCue": "Puño apoyado sobre palma abierta",
+    "movementCue": "Subir ambas manos juntas",
+    "pictogramUrl": "/pictograms/ayuda.svg",
+    "glossaryTermId": "ayuda",
+    "tone": "rose"
+  },
+  {
+    "id": "caa-mas-despacio",
+    "label": "Más despacio",
+    "category": "aula",
+    "handCue": "Palma abierta hacia abajo",
+    "movementCue": "Deslizar despacio sobre el brazo o aire",
+    "pictogramUrl": "/pictograms/tiempo-evolutivo.svg",
+    "glossaryTermId": "otra-vez",
+    "tone": "amber"
+  },
+  {
+    "id": "caa-mostrar-sena",
+    "label": "Mostrar la seña",
+    "category": "aula",
+    "handCue": "Manos visibles frente al pecho",
+    "movementCue": "Señalar el cuadro de seña LSEC",
+    "pictogramUrl": "/pictograms/hola.svg",
+    "glossaryTermId": "hola",
+    "tone": "blue"
+  },
+  {
+    "id": "caa-ver-3d",
+    "label": "Quiero ver el 3D",
+    "category": "aula",
+    "handCue": "Dos dedos desde los ojos al frente",
+    "movementCue": "Indicar observación del modelo",
+    "pictogramUrl": "/pictograms/evidencia-cientifica.svg",
+    "glossaryTermId": "evidencia-cientifica",
+    "tone": "blue"
+  },
+  {
+    "id": "caa-fosil",
+    "label": "Fósil",
+    "category": "ciencias",
+    "handCue": "Huella sobre palma + F-O-S-I-L",
+    "movementCue": "Marcar sobre la mano abierta",
+    "pictogramUrl": "/pictograms/fosil.svg",
+    "glossaryTermId": "fosil",
+    "tone": "amber"
+  },
+  {
+    "id": "caa-craneo",
+    "label": "Cráneo",
+    "category": "ciencias",
+    "handCue": "Manos en copa alrededor de la cabeza",
+    "movementCue": "Mostrar forma y tamaño",
+    "pictogramUrl": "/pictograms/capacidad-craneal.svg",
+    "glossaryTermId": "capacidad-craneal",
+    "tone": "blue"
+  },
+  {
+    "id": "caa-caminar",
+    "label": "Caminar en 2 pies",
+    "category": "ciencias",
+    "handCue": "Dos dedos caminando sobre la palma",
+    "movementCue": "Pasos alternados hacia adelante",
+    "pictogramUrl": "/pictograms/bipedismo.svg",
+    "glossaryTermId": "bipedismo",
+    "tone": "emerald"
+  },
+  {
+    "id": "caa-herramienta",
+    "label": "Piedra tallada",
+    "category": "ciencias",
+    "handCue": "Dos manos como tallando piedra",
+    "movementCue": "Golpes suaves controlados",
+    "pictogramUrl": "/pictograms/herramienta-litica.svg",
+    "glossaryTermId": "herramienta-litica",
+    "tone": "amber"
+  },
+  {
+    "id": "caa-arbol",
+    "label": "Árbol evolutivo",
+    "category": "ciencias",
+    "handCue": "Mano abierta con dedos en ramas",
+    "movementCue": "Abrir hacia arriba con ramas",
+    "pictogramUrl": "/pictograms/hominino.svg",
+    "glossaryTermId": "hominino",
+    "tone": "emerald"
+  }
+]

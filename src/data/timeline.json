@@ -1,0 +1,69 @@
+[
+  {
+    "id": "hito-australopithecus",
+    "order": 1,
+    "eraLabel": "Hace ~3,9 a 2,9 millones de años",
+    "shortEra": "~3,9 Ma",
+    "title": "Australopithecus afarensis",
+    "kidTitle": "1. Caminar en dos pies",
+    "kidSummary": "Hace casi 4 millones de años ya existían parientes que caminaban derechos sobre dos pies en África.",
+    "juvenilSummary": "Los fósiles de Australopithecus afarensis en África oriental muestran bipedismo habitual combinado con un cráneo compacto (~430 cm³) y prognatismo facial marcado.",
+    "keyEvidence": "Evidencia fósil de cráneo y base craneal (foramen magno centrado).",
+    "relatedSpecimenId": "australopithecus-afarensis",
+    "glossaryTermId": "bipedismo"
+  },
+  {
+    "id": "hito-habilis",
+    "order": 2,
+    "eraLabel": "Hace ~2,4 a 1,4 millones de años",
+    "shortEra": "~2,4 Ma",
+    "title": "Homo habilis",
+    "kidTitle": "2. Cráneo más redondo y manos hábiles",
+    "kidSummary": "Su cabeza era un poco más redonda y usaba piedras golpeadas con filo simple.",
+    "juvenilSummary": "Homo habilis muestra un incremento en la capacidad craneal (~600–700 cm³) y se asocia con las primeras herramientas líticas simples (industria Olduvayense).",
+    "keyEvidence": "Evidencia fósil craneal y hallazgos arqueológicos tempranos en África.",
+    "relatedSpecimenId": "homo-habilis",
+    "glossaryTermId": "capacidad-craneal"
+  },
+  {
+    "id": "hito-bifaz",
+    "order": 3,
+    "eraLabel": "Hace ~1,7 millones a 300.000 años",
+    "shortEra": "~1,7 Ma",
+    "title": "Bifaz achelense (piedra tallada)",
+    "kidTitle": "3. Herramientas talladas por dos lados",
+    "kidSummary": "Las manos libres permitieron golpear piedras con cuidado para crear herramientas útiles.",
+    "juvenilSummary": "La tecnología Achelense representa planificación motora fina: piedras talladas simétricamente por ambas caras que perduraron durante más de un millón de años.",
+    "keyEvidence": "Artefacto arqueológico con facetas de lascado intencional (no es hueso).",
+    "relatedSpecimenId": "herramienta-litica",
+    "glossaryTermId": "herramienta-litica"
+  },
+  {
+    "id": "hito-neandertal",
+    "order": 4,
+    "eraLabel": "Hace ~400.000 a 40.000 años",
+    "shortEra": "~400 ka",
+    "title": "Homo neanderthalensis",
+    "kidTitle": "4. Neandertales en Europa y Asia",
+    "kidSummary": "Tenían un cráneo grande, cejas óseas gruesas y fabricaban herramientas avanzadas.",
+    "juvenilSummary": "Homininos adaptados a climas variados de Eurasia con bóveda craneal amplia (~1.450 cm³), arco supraorbital marcado y compleja industria lítica Musteriense.",
+    "keyEvidence": "Evidencia fósil abundante en Europa y Asia occidental.",
+    "coexistenceNote": "¡Dato clave! Los neandertales vivieron al mismo tiempo que Homo sapiens durante decenas de miles de años.",
+    "relatedSpecimenId": "homo-neanderthalensis",
+    "glossaryTermId": "arco-supraorbital"
+  },
+  {
+    "id": "hito-sapiens",
+    "order": 5,
+    "eraLabel": "Hace ~300.000 años hasta hoy",
+    "shortEra": "~300 ka – Hoy",
+    "title": "Homo sapiens",
+    "kidTitle": "5. Nuestra especie y las lenguas visuales",
+    "kidSummary": "Somos Homo sapiens. Todas las personas compartimos la misma especie y nos comunicamos en muchas lenguas, ¡como la LSEC!",
+    "juvenilSummary": "Homo sapiens surgió en África hace ~300.000 años y convivió con otros linajes humanos (como los neandertales). Presenta frente vertical, bóveda globular, mentón definido y gran diversidad cultural y lingüística.",
+    "keyEvidence": "Evidencia fósil temprana (p. ej. Jebel Irhoud) y diversidad humana actual sin jerarquías.",
+    "coexistenceNote": "Convivió con Homo neanderthalensis: la evolución es un árbol con ramas, NO una fila única.",
+    "relatedSpecimenId": "homo-sapiens",
+    "glossaryTermId": "hominino"
+  }
+]

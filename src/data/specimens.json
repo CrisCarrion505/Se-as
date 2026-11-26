@@ -1,0 +1,352 @@
+[
+  {
+    "id": "australopithecus-afarensis",
+    "scientificName": "Australopithecus afarensis",
+    "commonLabel": "Hominino temprano (África oriental)",
+    "kidName": "Australopithecus (caminaba en 2 pies)",
+    "approxTimeRange": "Hace ~3,9 a 2,9 millones de años",
+    "evidenceKind": "evidencia_fosil",
+    "kidEvidenceNote": "La parte café es fósil real. La parte gris de abajo es un dibujo de apoyo para mostrar por dónde salía la columna.",
+    "evidenceNote": "Evidencia fósil en bóveda craneal, rostro y maxilar. La zona gris de la base craneal representa una reconstrucción parcial ilustrativa para mostrar la ubicación del foramen magno.",
+    "modelUrl": "/models/australopithecus-afarensis.glb",
+    "posterUrl": "/posters/australopithecus-afarensis.svg",
+    "altText": "Modelo 3D de cráneo de Australopithecus afarensis con bóveda craneal compacta, rostro proyectado hacia adelante y base craneal parcialmente reconstruida.",
+    "primaryGlossaryTermId": "bipedismo",
+    "traits": {
+      "craneo": "Capacidad craneal aproximada de 400 a 500 cm³, frente baja e inclinada y prognatismo facial marcado.",
+      "bipedismo": "El foramen magno se ubica bajo la base del cráneo, evidencia compatible con postura erguida y marcha bípeda habitual.",
+      "herramientas": "No se han hallado herramientas líticas talladas complejas asociadas directamente a este cráneo; se investiga el uso ocasional de piedras naturales."
+    },
+    "kidTraits": {
+      "craneo": "Cráneo pequeño (~430 cm³) con la mandíbula hacia adelante.",
+      "bipedismo": "Ya caminaba erguido sobre dos pies, como nosotros.",
+      "herramientas": "Aún no tallaba piedras complejas; usaba piedras naturales."
+    },
+    "presets": [
+      { "id": "frontal", "label": "Frontal", "orbit": "0deg 80deg 115%", "target": "0m 0.005m 0m" },
+      { "id": "lateral", "label": "Lateral", "orbit": "90deg 82deg 115%", "target": "0m 0.005m 0m" },
+      { "id": "craneal", "label": "Craneal", "orbit": "0deg 12deg 120%", "target": "0m 0.01m -0.01m" }
+    ],
+    "hotspots": [
+      {
+        "id": "hs-aus-craneo",
+        "label": "Bóveda craneal compacta",
+        "traitCategory": "craneo",
+        "evidenceKind": "evidencia_fosil",
+        "position": "0 0.087 -0.015",
+        "normal": "0 1 0",
+        "kidExplanation": "Su cabeza era más pequeña (~430 cm³). Así vemos cómo cambió la forma del cráneo con el tiempo.",
+        "plainExplanation": "El volumen interno del cráneo ronda los 430 cm³. Observar su tamaño permite comparar cambios anatómicos a lo largo del tiempo.",
+        "glossaryTermId": "capacidad-craneal"
+      },
+      {
+        "id": "hs-aus-rostro",
+        "label": "Prognatismo facial",
+        "traitCategory": "craneo",
+        "evidenceKind": "evidencia_fosil",
+        "position": "0 -0.018 0.089",
+        "normal": "0 0 1",
+        "kidExplanation": "Su boca y mandíbula salen hacia adelante. Mira el modelo de lado para notarlo mejor.",
+        "plainExplanation": "La parte inferior del rostro y la mandíbula sobresalen hacia adelante. Es un rasgo observable en fósiles de homininos tempranos.",
+        "glossaryTermId": "prognatismo"
+      },
+      {
+        "id": "hs-aus-bipedismo",
+        "label": "Base craneal reconstruida",
+        "traitCategory": "bipedismo",
+        "evidenceKind": "reconstruccion_ilustrativa",
+        "position": "0 -0.045 -0.022",
+        "normal": "0 -1 0",
+        "kidExplanation": "Esta zona gris está reconstruida para mostrar que la cabeza se apoyaba recta para caminar en dos pies.",
+        "plainExplanation": "Esta sección gris es una reconstrucción parcial para ubicar el foramen magno en la base, rasgo ligado al bipedismo.",
+        "glossaryTermId": "reconstruccion"
+      }
+    ],
+    "attribution": {
+      "sourceName": "Modelo didáctico geométrico temporal (Grupo 2 ESPE; reemplazo objetivo: AfricanFossils / MorphoSource)",
+      "repositoryUrl": "https://africanfossils.org",
+      "license": "CC0 1.0 (modelo didáctico)",
+      "scientificValidationStatus": "borrador_revision_docente"
+    }
+  },
+  {
+    "id": "homo-habilis",
+    "scientificName": "Homo habilis",
+    "commonLabel": "Primer fabricante de herramientas de piedra (África)",
+    "kidName": "Homo habilis (manos hábiles con piedra)",
+    "approxTimeRange": "Hace ~2,4 a 1,4 millones de años",
+    "evidenceKind": "evidencia_fosil",
+    "kidEvidenceNote": "Evidencia fósil de cráneo más redondeado que Australopithecus. Vivió en la época de las primeras piedras talladas.",
+    "evidenceNote": "Evidencia fósil de cráneo con bóveda más amplia y rostro menos proyectado que homininos anteriores, asociado a las primeras industrias líticas simples.",
+    "modelUrl": "/models/homo-habilis.glb",
+    "posterUrl": "/posters/homo-habilis.svg",
+    "altText": "Modelo 3D de cráneo de Homo habilis con bóveda craneal intermedia más redondeada y menor proyección facial.",
+    "primaryGlossaryTermId": "herramienta-litica",
+    "traits": {
+      "craneo": "Capacidad craneal intermedia (~600 a 700 cm³), bóveda más redondeada y menor prognatismo facial que Australopithecus.",
+      "bipedismo": "Marcha bípeda habitual que dejaba las manos libres para transportar y golpear piedras.",
+      "herramientas": "Asociado a herramientas líticas tempranas (industria Olduvayense: guijarros golpeados para obtener filos simples)."
+    },
+    "kidTraits": {
+      "craneo": "Cráneo mediano (~650 cm³), un poco más redondo y cara menos salida.",
+      "bipedismo": "Caminaba en dos pies y usaba sus manos con precisión.",
+      "herramientas": "Usaba piedras golpeadas con filo simple para cortar."
+    },
+    "presets": [
+      { "id": "frontal", "label": "Frontal", "orbit": "0deg 80deg 115%", "target": "0m 0.005m 0m" },
+      { "id": "lateral", "label": "Lateral", "orbit": "90deg 82deg 115%", "target": "0m 0.005m 0m" },
+      { "id": "craneal", "label": "Craneal", "orbit": "0deg 12deg 120%", "target": "0m 0.01m -0.01m" }
+    ],
+    "hotspots": [
+      {
+        "id": "hs-hab-craneo",
+        "label": "Bóveda más redondeada",
+        "traitCategory": "craneo",
+        "evidenceKind": "evidencia_fosil",
+        "position": "0 0.095 -0.015",
+        "normal": "0 1 0",
+        "kidExplanation": "Su cráneo es más redondo (~650 cm³) que el de Australopithecus.",
+        "plainExplanation": "La capacidad craneal aumenta a ~600–700 cm³ respecto a Australopithecus, con una curva superior más redondeada.",
+        "glossaryTermId": "capacidad-craneal"
+      },
+      {
+        "id": "hs-hab-rostro",
+        "label": "Rostro menos saliente",
+        "traitCategory": "craneo",
+        "evidenceKind": "evidencia_fosil",
+        "position": "0 -0.015 0.075",
+        "normal": "0 0 1",
+        "kidExplanation": "Su mandíbula ya no sobresale tanto hacia adelante.",
+        "plainExplanation": "El maxilar presenta menor proyección hacia adelante comparado con homininos más antiguos.",
+        "glossaryTermId": "prognatismo"
+      },
+      {
+        "id": "hs-hab-base",
+        "label": "Base craneal para postura erguida",
+        "traitCategory": "bipedismo",
+        "evidenceKind": "evidencia_fosil",
+        "position": "0 -0.036 -0.02",
+        "normal": "0 -1 0",
+        "kidExplanation": "El orificio debajo del cráneo muestra que caminaba erguido con las manos libres.",
+        "plainExplanation": "El foramen magno ubicado debajo del cráneo respalda la postura bípeda y la liberación de las manos.",
+        "glossaryTermId": "bipedismo"
+      }
+    ],
+    "attribution": {
+      "sourceName": "Modelo didáctico geométrico temporal (Grupo 2 ESPE; reemplazo objetivo: AfricanFossils KNM-ER 1813 CC BY-NC-SA)",
+      "repositoryUrl": "https://africanfossils.org",
+      "license": "CC0 1.0 (modelo didáctico)",
+      "scientificValidationStatus": "borrador_revision_docente"
+    }
+  },
+  {
+    "id": "herramienta-litica",
+    "scientificName": "Bifaz achelense (piedra tallada)",
+    "commonLabel": "Herramienta lítica tallada por ambas caras",
+    "kidName": "Piedra tallada (herramienta antigua)",
+    "approxTimeRange": "Hace ~1,7 millones a 300.000 años",
+    "evidenceKind": "artefacto_arqueologico",
+    "kidEvidenceNote": "No es un hueso ni fósil: es una piedra que las manos antiguas golpearon con cuidado para hacer un filo.",
+    "evidenceNote": "Artefacto arqueológico tallado intencionalmente por ambas caras. No es un resto óseo fósil, sino evidencia cultural y tecnológica del uso de herramientas.",
+    "modelUrl": "/models/herramienta-litica.glb",
+    "posterUrl": "/posters/herramienta-litica.svg",
+    "altText": "Modelo 3D de una herramienta lítica bifaz en piedra gris tallada con forma almendrada, bordes afilados y base redondeada para sujetar con la mano.",
+    "primaryGlossaryTermId": "herramienta-litica",
+    "traits": {
+      "craneo": "No aplica (es un artefacto de piedra, no un cráneo). Se relaciona con habilidades de planificación motora fina.",
+      "bipedismo": "Caminar sobre dos pies dejó libres las manos para transportar piedras, golpearlas con precisión y fabricar herramientas.",
+      "herramientas": "Tallada por ambas caras mediante golpes controlados (lascado) para obtener un filo simétrico apto para cortar, raspar o perforar."
+    },
+    "kidTraits": {
+      "craneo": "Es una piedra tallada, no un cráneo. Muestra mucha habilidad manual.",
+      "bipedismo": "Al caminar en dos pies, las manos quedaron libres para crear herramientas.",
+      "herramientas": "Tiene filo por los dos lados y una base redonda para agarrarla con la mano."
+    },
+    "presets": [
+      { "id": "frontal", "label": "Frontal", "orbit": "0deg 85deg 115%", "target": "0m 0m 0m" },
+      { "id": "lateral", "label": "Lateral", "orbit": "90deg 85deg 115%", "target": "0m 0m 0m" },
+      { "id": "craneal", "label": "Craneal", "orbit": "0deg 15deg 120%", "target": "0m 0m 0m" }
+    ],
+    "hotspots": [
+      {
+        "id": "hs-lit-filo",
+        "label": "Filo bifacial tallado",
+        "traitCategory": "herramientas",
+        "evidenceKind": "artefacto_arqueologico",
+        "position": "0.045 0.015 0.006",
+        "normal": "0.95 0.2 0.2",
+        "kidExplanation": "Los bordes fueron golpeados por los dos lados para poder cortar.",
+        "plainExplanation": "Los bordes fueron rebajados por ambas caras para lograr un filo útil para cortar y procesar alimentos o madera.",
+        "glossaryTermId": "herramienta-litica"
+      },
+      {
+        "id": "hs-lit-lascas",
+        "label": "Facetas de lascado",
+        "traitCategory": "herramientas",
+        "evidenceKind": "artefacto_arqueologico",
+        "position": "0 0.01 0.025",
+        "normal": "0 0 1",
+        "kidExplanation": "Cada marca plana muestra dónde se golpeó la piedra a propósito.",
+        "plainExplanation": "Cada marca plana indica el lugar donde se desprendió una lasca de piedra mediante golpes planificados.",
+        "glossaryTermId": "evidencia-cientifica"
+      },
+      {
+        "id": "hs-lit-base",
+        "label": "Base de sujeción manual",
+        "traitCategory": "bipedismo",
+        "evidenceKind": "artefacto_arqueologico",
+        "position": "0 -0.068 0.021",
+        "normal": "0 -0.6 0.8",
+        "kidExplanation": "La parte de abajo es redonda para sostenerla cómodo con la mano.",
+        "plainExplanation": "La parte inferior conserva superficie más redondeada para sostener la herramienta con la mano sin lastimarse.",
+        "glossaryTermId": "bipedismo"
+      }
+    ],
+    "attribution": {
+      "sourceName": "Modelo didáctico geométrico temporal (Grupo 2 ESPE; reemplazo objetivo: Museum of Stone Tools / Sketchfab CC)",
+      "repositoryUrl": "https://stonetoolsmuseum.com",
+      "license": "CC0 1.0 (modelo didáctico)",
+      "scientificValidationStatus": "borrador_revision_docente"
+    }
+  },
+  {
+    "id": "homo-neanderthalensis",
+    "scientificName": "Homo neanderthalensis",
+    "commonLabel": "Hominino del Pleistoceno (Eurasia)",
+    "kidName": "Neandertal (pariente fósil con cejas óseas)",
+    "approxTimeRange": "Hace ~400.000 a 40.000 años",
+    "evidenceKind": "evidencia_fosil",
+    "kidEvidenceNote": "Evidencia fósil de un cráneo grande con un borde grueso sobre los ojos. Vivió al mismo tiempo que Homo sapiens.",
+    "evidenceNote": "Evidencia fósil de bóveda craneal amplia y alargada, arco supraorbital doble y abertura nasal ancha. Los rasgos reflejan adaptación evolutiva y nunca superioridad entre poblaciones.",
+    "modelUrl": "/models/homo-neanderthalensis.glb",
+    "posterUrl": "/posters/homo-neanderthalensis.svg",
+    "altText": "Modelo 3D de cráneo de Homo neanderthalensis con bóveda craneal amplia y alargada, arco supraorbital prominente y abertura nasal ancha.",
+    "primaryGlossaryTermId": "arco-supraorbital",
+    "traits": {
+      "craneo": "Capacidad craneal amplia (~1.400 a 1.600 cm³), arco supraorbital marcado en doble curva y región occipital alargada.",
+      "bipedismo": "Postura completamente bípeda; foramen magno centrado en la base del cráneo.",
+      "herramientas": "Asociado a industrias líticas elaboradas (como la tecnología Musteriense) con lascas planificadas y herramientas especializadas."
+    },
+    "kidTraits": {
+      "craneo": "Cráneo muy amplio (~1.450 cm³) y hueso grueso encima de los ojos.",
+      "bipedismo": "Caminaba completamente erguido sobre dos pies.",
+      "herramientas": "Fabricaba puntas y raspadores de piedra muy cuidados."
+    },
+    "presets": [
+      { "id": "frontal", "label": "Frontal", "orbit": "0deg 80deg 115%", "target": "0m 0.01m 0m" },
+      { "id": "lateral", "label": "Lateral", "orbit": "90deg 82deg 118%", "target": "0m 0.01m -0.01m" },
+      { "id": "craneal", "label": "Craneal", "orbit": "0deg 12deg 125%", "target": "0m 0.01m -0.02m" }
+    ],
+    "hotspots": [
+      {
+        "id": "hs-nea-craneo",
+        "label": "Bóveda craneal amplia",
+        "traitCategory": "craneo",
+        "evidenceKind": "evidencia_fosil",
+        "position": "0 0.105 -0.022",
+        "normal": "0 1 0",
+        "kidExplanation": "Su cabeza era tan grande como la nuestra (~1.450 cm³), pero más larga hacia atrás.",
+        "plainExplanation": "Su volumen craneal es comparable o incluso mayor al promedio humano actual, mostrando que la evolución no es una línea simple hacia un único modelo.",
+        "glossaryTermId": "capacidad-craneal"
+      },
+      {
+        "id": "hs-nea-arco",
+        "label": "Arco supraorbital prominente",
+        "traitCategory": "craneo",
+        "evidenceKind": "evidencia_fosil",
+        "position": "0 0.045 0.082",
+        "normal": "0 0.2 0.98",
+        "kidExplanation": "Mira el hueso grueso sobre ambos ojos: es una pista fácil para reconocer al neandertal.",
+        "plainExplanation": "Presenta un reborde óseo continuo y marcado sobre las cavidades de los ojos, rasgo clave para identificar cráneos neandertales.",
+        "glossaryTermId": "arco-supraorbital"
+      },
+      {
+        "id": "hs-nea-occipital",
+        "label": "Región occipital alargada",
+        "traitCategory": "craneo",
+        "evidenceKind": "evidencia_fosil",
+        "position": "0 0.032 -0.128",
+        "normal": "0 0 -1",
+        "kidExplanation": "La parte de atrás del cráneo se estira un poco hacia atrás.",
+        "plainExplanation": "La parte posterior del cráneo se prolonga suavemente (moño occipital). Es una forma craneal documentada en múltiples fósiles europeos y asiáticos.",
+        "glossaryTermId": "fosil"
+      }
+    ],
+    "attribution": {
+      "sourceName": "Modelo didáctico geométrico temporal (Grupo 2 ESPE; reemplazo objetivo: MorphoSource / Sketchfab CC)",
+      "repositoryUrl": "https://www.morphosource.org",
+      "license": "CC0 1.0 (modelo didáctico)",
+      "scientificValidationStatus": "borrador_revision_docente"
+    }
+  },
+  {
+    "id": "homo-sapiens",
+    "scientificName": "Homo sapiens",
+    "commonLabel": "Humano moderno (referencia fósil y anatómica)",
+    "kidName": "Homo sapiens (nuestra especie)",
+    "approxTimeRange": "Hace ~300.000 años hasta el presente",
+    "evidenceKind": "evidencia_fosil",
+    "kidEvidenceNote": "Nuestra especie apareció hace ~300.000 años y convivió durante miles de años con los neandertales.",
+    "evidenceNote": "Referencia anatómica basada en fósiles tempranos de Homo sapiens (p. ej. Jebel Irhoud / anatomía moderna): frente vertical, bóveda globular y mentón definido. Todos los humanos actuales compartimos la misma especie sin jerarquías.",
+    "modelUrl": "/models/homo-sapiens.glb",
+    "posterUrl": "/posters/homo-sapiens.svg",
+    "altText": "Modelo 3D de cráneo de Homo sapiens con bóveda craneal globular alta, frente vertical, rostro retraído y mentón definido.",
+    "primaryGlossaryTermId": "hominino",
+    "traits": {
+      "craneo": "Bóveda craneal globular alta (~1.300 a 1.500 cm³), frente casi vertical, arco supraorbital reducido y mentón óseo definido.",
+      "bipedismo": "Postura bípeda estable con foramen magno centrado en la base del cráneo.",
+      "herramientas": "Amplia diversidad de herramientas en piedra, hueso y otros materiales, junto con lenguaje simbólico y cooperación cultural."
+    },
+    "kidTraits": {
+      "craneo": "Frente alta y recta, cráneo redondo (~1.350 cm³) y barbilla (mentón) marcada.",
+      "bipedismo": "Caminamos en dos pies y usamos las manos para crear y comunicarnos con señas.",
+      "herramientas": "Creamos herramientas variadas, arte y lenguas (como la LSEC)."
+    },
+    "presets": [
+      { "id": "frontal", "label": "Frontal", "orbit": "0deg 80deg 115%", "target": "0m 0.01m 0m" },
+      { "id": "lateral", "label": "Lateral", "orbit": "90deg 82deg 115%", "target": "0m 0.01m 0m" },
+      { "id": "craneal", "label": "Craneal", "orbit": "0deg 12deg 120%", "target": "0m 0.01m -0.01m" }
+    ],
+    "hotspots": [
+      {
+        "id": "hs-sap-frente",
+        "label": "Frente vertical y bóveda globular",
+        "traitCategory": "craneo",
+        "evidenceKind": "evidencia_fosil",
+        "position": "0 0.095 0.045",
+        "normal": "0 0.6 0.8",
+        "kidExplanation": "La frente sube recta y la cabeza tiene forma redonda.",
+        "plainExplanation": "La frente es casi vertical y el neurocráneo tiene forma globular, a diferencia de la bóveda alargada neandertal.",
+        "glossaryTermId": "capacidad-craneal"
+      },
+      {
+        "id": "hs-sap-menton",
+        "label": "Mentón óseo definido",
+        "traitCategory": "craneo",
+        "evidenceKind": "evidencia_fosil",
+        "position": "0 -0.055 0.072",
+        "normal": "0 -0.2 0.98",
+        "kidExplanation": "La barbilla (mentón) sobresale un poco hacia adelante en la mandíbula.",
+        "plainExplanation": "La prominencia del mentón en la mandíbula inferior es un rasgo anatómico característico de Homo sapiens.",
+        "glossaryTermId": "hominino"
+      },
+      {
+        "id": "hs-sap-bipedismo",
+        "label": "Manos libres y comunicación",
+        "traitCategory": "bipedismo",
+        "evidenceKind": "evidencia_fosil",
+        "position": "0 -0.036 -0.02",
+        "normal": "0 -1 0",
+        "kidExplanation": "Caminar en dos pies permite usar nuestras manos para herramientas y para la Lengua de Señas.",
+        "plainExplanation": "El bipedismo sostiene la postura erguida y libera por completo las manos para la fabricación de herramientas y la comunicación visual en lengua de señas.",
+        "glossaryTermId": "bipedismo"
+      }
+    ],
+    "attribution": {
+      "sourceName": "Modelo didáctico geométrico temporal (Grupo 2 ESPE; reemplazo objetivo: MorphoSource / Sketchfab CC)",
+      "repositoryUrl": "https://www.morphosource.org",
+      "license": "CC0 1.0 (modelo didáctico)",
+      "scientificValidationStatus": "borrador_revision_docente"
+    }
+  }
+]

@@ -1,0 +1,128 @@
+{
+  "nodes": [
+    {
+      "id": "ancestro-comun",
+      "label": "Antepasado común de los homininos",
+      "kidLabel": "Abuelo común muy antiguo",
+      "timeRange": "Hace > 4 millones de años",
+      "shape": "circle",
+      "x": 95,
+      "y": 170,
+      "kidSummary": "De un antepasado común nacieron varias ramas diferentes, igual que las ramas de un árbol.",
+      "juvenilSummary": "Los homininos comparten antepasados comunes antiguos a partir de los cuales divergieron múltiples linajes evolutivos, no una única línea recta.",
+      "glossaryTermId": "hominino"
+    },
+    {
+      "id": "rama-australopithecus",
+      "label": "Australopithecus afarensis",
+      "kidLabel": "Australopithecus (rama temprana)",
+      "timeRange": "~3,9 – 2,9 Ma",
+      "shape": "square",
+      "x": 245,
+      "y": 240,
+      "parentId": "ancestro-comun",
+      "kidSummary": "Caminaba en dos pies hace más de 3 millones de años. Su cráneo era pequeño.",
+      "juvenilSummary": "Rama temprana de homininos bípedos de África oriental con capacidad craneal compacta (~430 cm³) y prognatismo marcado.",
+      "relatedSpecimenId": "australopithecus-afarensis",
+      "glossaryTermId": "bipedismo"
+    },
+    {
+      "id": "rama-habilis",
+      "label": "Homo habilis",
+      "kidLabel": "Homo habilis (primeras herramientas)",
+      "timeRange": "~2,4 – 1,4 Ma",
+      "shape": "diamond",
+      "x": 310,
+      "y": 115,
+      "parentId": "ancestro-comun",
+      "kidSummary": "Rama del género Homo que ya tenía un cráneo más redondo y usaba piedras con filo.",
+      "juvenilSummary": "Uno de los primeros representantes del género Homo, asociado al uso temprano de herramientas de piedra tallada.",
+      "relatedSpecimenId": "homo-habilis",
+      "glossaryTermId": "herramienta-litica"
+    },
+    {
+      "id": "ancestro-homo-tardio",
+      "label": "Antepasado común tardío (género Homo)",
+      "kidLabel": "Rama común de Homo",
+      "timeRange": "~700.000 – 500.000 años",
+      "shape": "circle",
+      "x": 455,
+      "y": 115,
+      "parentId": "rama-habilis",
+      "kidSummary": "De esta rama salieron dos caminos hermanos que vivieron al mismo tiempo: Neandertales y Homo sapiens.",
+      "juvenilSummary": "De poblaciones ancestrales del género Homo divergieron ramas hermanas que coexistieron temporalmente: Homo neanderthalensis y Homo sapiens.",
+      "glossaryTermId": "hominino"
+    },
+    {
+      "id": "rama-neandertal",
+      "label": "Homo neanderthalensis",
+      "kidLabel": "Neandertales (convivió con nosotros)",
+      "timeRange": "~400.000 – 40.000 años",
+      "shape": "triangle",
+      "x": 635,
+      "y": 65,
+      "parentId": "ancestro-homo-tardio",
+      "dashedBranch": true,
+      "coexistenceGroup": true,
+      "kidSummary": "No desaparecieron antes de que existiéramos: ¡vivieron al mismo tiempo que Homo sapiens!",
+      "juvenilSummary": "Linaje hermano que habitó Eurasia con gran volumen craneal y herramientas complejas. Coexistió e incluso tuvo contacto con Homo sapiens antes de extinguirse hace ~40.000 años.",
+      "relatedSpecimenId": "homo-neanderthalensis",
+      "glossaryTermId": "arco-supraorbital"
+    },
+    {
+      "id": "rama-sapiens",
+      "label": "Homo sapiens (humanos actuales)",
+      "kidLabel": "Homo sapiens (nuestra rama)",
+      "timeRange": "~300.000 años – Presente",
+      "shape": "square",
+      "x": 655,
+      "y": 180,
+      "parentId": "ancestro-homo-tardio",
+      "coexistenceGroup": true,
+      "kidSummary": "Es nuestra rama. Todas las personas del mundo somos iguales en dignidad y pertenecemos a esta misma rama.",
+      "juvenilSummary": "Nuestra especie surgió en África hace ~300.000 años y coexistió con los neandertales. Hoy somos la única rama viva de los homininos, sin jerarquías entre poblaciones humanas.",
+      "relatedSpecimenId": "homo-sapiens",
+      "glossaryTermId": "hominino"
+    }
+  ],
+  "questions": [
+    {
+      "id": "arbol-q1",
+      "prompt": "Al observar las ramas de Homo neanderthalensis y Homo sapiens en el árbol, ¿qué afirmación es científicamente correcta?",
+      "kidPrompt": "Mira las dos ramas de la derecha (Neandertal y Homo sapiens). ¿Qué es verdad?",
+      "options": [
+        {
+          "id": "aq1-a",
+          "label": "Son ramas hermanas que vivieron al mismo tiempo durante miles de años",
+          "isCorrect": true
+        },
+        {
+          "id": "aq1-b",
+          "label": "Primero terminó una especie en fila recta y luego apareció la otra",
+          "isCorrect": false,
+          "hintIfWrong": "Pista: mira el recuadro punteado «Convivieron en el tiempo» a la derecha del árbol. Ambos rangos de tiempo se superponen."
+        }
+      ],
+      "successMessage": "¡Muy bien! La evolución funciona como un árbol con ramas que pueden convivir, no como una fila recta."
+    },
+    {
+      "id": "arbol-q2",
+      "prompt": "¿Por qué usamos un árbol con varias ramas en lugar de una fila de «menos a más avanzado»?",
+      "kidPrompt": "¿Por qué dibujamos un árbol con ramas y no una fila en escalera?",
+      "options": [
+        {
+          "id": "aq2-a",
+          "label": "Porque existieron varias especies parientes con distintas adaptaciones y sin jerarquías",
+          "isCorrect": true
+        },
+        {
+          "id": "aq2-b",
+          "label": "Porque solo existió una única especie antigua antes de nosotros",
+          "isCorrect": false,
+          "hintIfWrong": "Pista: pulsa los distintos nodos del árbol (círculo, cuadrado, rombo y triángulo) para ver cuántas especies parientes existieron."
+        }
+      ],
+      "successMessage": "¡Excelente! El árbol ramificado corrige el mito de la marcha lineal y muestra la riqueza de la evidencia fósil."
+    }
+  ]
+}

@@ -1,0 +1,580 @@
+@import "tailwindcss";
+
+/* ============================================================================
+   Design Tokens WCAG 2.2 AA / AAA — RF-09 (Personalización en vivo)
+   Todos los contrastes de texto normal superan >= 4.5:1 (en modo AAA > 10:1)
+   ============================================================================ */
+:root {
+  --font-scale: 1;
+  --font-sans: 'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Superficies y texto */
+  --bg-page: #f4f7f9;
+  --bg-surface: #ffffff;
+  --bg-surface-muted: #eef3f7;
+  --viewer-bg: #edf1f5;
+  --border-subtle: #cbd5e1;
+  --border-strong: #64748b;
+
+  --text-primary: #0f172a;
+  --text-secondary: #334155;
+  --text-inverse: #ffffff;
+
+  /* Acento principal (Teal profundo — contraste 7.9:1 sobre blanco) */
+  --accent-primary: #0f5c57;
+  --accent-primary-hover: #0b4440;
+  --accent-soft: #e6f4f1;
+
+  /* Insignias de rigor científico (ícono + borde + texto, nunca solo color) */
+  --badge-fossil-bg: #fef3c7;
+  --badge-fossil-border: #92400e;
+  --badge-fossil-text: #78350f;
+
+  --badge-recon-bg: #dbeafe;
+  --badge-recon-border: #1d4ed8;
+  --badge-recon-text: #1e3a8a;
+
+  --badge-artifact-bg: #ccfbf1;
+  --badge-artifact-border: #0f766e;
+  --badge-artifact-text: #134e4a;
+
+  /* Retroalimentación visual no punitiva (cero audio) */
+  --status-success-bg: #ecfdf5;
+  --status-success-border: #047857;
+  --status-success-text: #065f46;
+
+  --status-hint-bg: #fffbeb;
+  --status-hint-border: #b45309;
+  --status-hint-text: #78350f;
+
+  /* Foco de alto contraste WCAG 2.4.7 + 1.4.11 */
+  --focus-ring: #be123c;
+
+  /* Objetivos táctiles mínimos >= 44x44 px (RNF-01) */
+  --target-min: 2.75rem; /* 44px */
+}
+
+/* Alto contraste AAA (RF-09) */
+:root[data-contrast="high"] {
+  --bg-page: #ffffff;
+  --bg-surface: #ffffff;
+  --bg-surface-muted: #f1f5f9;
+  --border-subtle: #0f172a;
+  --border-strong: #000000;
+
+  --text-primary: #000000;
+  --text-secondary: #0f172a;
+  --text-inverse: #ffffff;
+
+  --accent-primary: #003833;
+  --accent-primary-hover: #002421;
+  --accent-soft: #d9f2ee;
+
+  --badge-fossil-bg: #fef08a;
+  --badge-fossil-border: #000000;
+  --badge-fossil-text: #000000;
+
+  --badge-recon-bg: #bfdbfe;
+  --badge-recon-border: #000000;
+  --badge-recon-text: #000000;
+
+  --badge-artifact-bg: #99f6e4;
+  --badge-artifact-border: #000000;
+  --badge-artifact-text: #000000;
+
+  --status-success-bg: #bbf7d0;
+  --status-success-border: #000000;
+  --status-success-text: #000000;
+
+  --status-hint-bg: #fde68a;
+  --status-hint-border: #000000;
+  --status-hint-text: #000000;
+
+  --focus-ring: #b91c1c;
+}
+
+/* Fondo neutro oscuro opcional para visor 3D (RF-09) */
+:root[data-viewer-bg="dark"] {
+  --viewer-bg: #1e293b;
+}
+
+html {
+  font-family: var(--font-sans);
+  font-size: calc(16px * var(--font-scale));
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Evitar que enlaces internos queden ocultos bajo la cabecera sticky (content-first-noise-reduction) */
+:target {
+  scroll-margin-top: 5.5rem;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  line-height: 1.55;
+}
+
+/* Foco visible de alto contraste en toda la app (accessibility + color guide) */
+:where(a:any-link, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 3px;
+}
+
+/* Utilidad accesible .visually-hidden con soporte :focus-within para skip link */
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+.skip-link:focus-visible {
+  position: fixed;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 9999;
+  background-color: var(--text-primary);
+  color: var(--text-inverse);
+  padding: 0.75rem 1.25rem;
+  border-radius: 0.5rem;
+  font-weight: 700;
+  text-decoration: none;
+  min-block-size: var(--target-min);
+  display: inline-flex;
+  align-items: center;
+}
+
+/* Botones táctiles >= 44x44px usando min-inline-size / min-block-size (nunca fijos) */
+.touch-target {
+  min-inline-size: var(--target-min);
+  min-block-size: var(--target-min);
+}
+
+@media (pointer: coarse) {
+  .touch-target {
+    min-inline-size: 3rem;
+    min-block-size: 3rem;
+  }
+}
+
+/* ============================================================================
+   Navegación principal (navbar guide): indicador no dependiente solo del color
+   ============================================================================ */
+.nav-link-btn[aria-current="page"] {
+  position: relative;
+  border-color: var(--accent-primary);
+  background-color: var(--accent-primary);
+  color: var(--text-inverse);
+}
+
+@media (forced-colors: active) {
+  .nav-link-btn[aria-current="page"] {
+    outline: 3px solid Highlight;
+    outline-offset: -3px;
+  }
+}
+
+/* ============================================================================
+   Native <dialog> — Modern Web Guidance (`dialog` guide)
+   MANDATORY: overscroll-behavior on dialog:modal & dialog::backdrop;
+   never set display on dialog unconditionally (scope with dialog[open]).
+   ============================================================================ */
+dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog::backdrop {
+  background: rgb(15 23 42 / 0.62);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+.app-modal-dialog {
+  margin: auto;
+  padding: 0;
+  border: 2px solid var(--text-primary);
+  border-radius: 1rem;
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  inline-size: min(38rem, calc(100dvw - 2rem));
+  max-block-size: calc(100svh - 2rem);
+  overflow-y: auto;
+  box-shadow: 0 24px 48px rgb(15 23 42 / 0.25);
+}
+
+.app-wide-dialog {
+  margin: auto;
+  padding: 0;
+  border: 2px solid var(--text-primary);
+  border-radius: 1rem;
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  inline-size: min(64rem, calc(100dvw - 1.5rem));
+  max-block-size: calc(100svh - 1.5rem);
+  overflow-y: auto;
+  box-shadow: 0 24px 56px rgb(15 23 42 / 0.3);
+}
+
+.app-drawer-dialog {
+  margin: 0 0 0 auto;
+  inset-block: 0;
+  inset-inline-end: 0;
+  padding: 0;
+  border: 0;
+  border-inline-start: 2px solid var(--border-strong);
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  inline-size: min(34rem, 94dvw);
+  block-size: 100svh;
+  max-block-size: 100svh;
+  max-inline-size: none;
+  overflow-y: auto;
+  box-shadow: -12px 0 36px rgb(15 23 42 / 0.24);
+}
+
+/* ============================================================================
+   Acordeones nativos <details> / <summary> (`accordion` guide)
+   - Sin headings dentro de <summary>
+   - Indicador chevron pegado al inicio de la etiqueta
+   - Animación progresiva con ::details-content + interpolate-size + allow-discrete
+   ============================================================================ */
+.app-accordion-item {
+  border: 2px solid var(--border-subtle);
+  border-radius: 0.75rem;
+  background-color: var(--bg-surface-muted);
+  overflow: hidden;
+}
+
+.app-accordion-summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-block-size: var(--target-min);
+  padding: 0.625rem 0.875rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  cursor: pointer;
+}
+
+.app-accordion-summary::-webkit-details-marker {
+  display: none;
+}
+
+.app-accordion-summary::before {
+  content: "";
+  inline-size: 0.65rem;
+  block-size: 0.65rem;
+  flex-shrink: 0;
+  border-inline-end: 2.5px solid currentColor;
+  border-block-end: 2.5px solid currentColor;
+  transform: rotate(-45deg);
+  margin-inline-end: 0.25rem;
+}
+
+.app-accordion-item[open] > .app-accordion-summary::before {
+  transform: rotate(45deg);
+}
+
+.app-accordion-item::details-content {
+  interpolate-size: allow-keywords;
+  overflow: clip;
+  contain: layout;
+}
+
+.app-accordion-item:not([open])::details-content {
+  block-size: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .app-accordion-summary::before {
+    transition: transform 0.2s ease;
+  }
+
+  .app-accordion-item::details-content {
+    transition: block-size, content-visibility, display;
+    transition-duration: 0.25s;
+    transition-timing-function: ease-in-out;
+    transition-behavior: allow-discrete;
+  }
+}
+
+.app-accordion-body {
+  border-block-start: 1px solid var(--border-subtle);
+  background-color: var(--bg-surface);
+  padding: 0.75rem 0.875rem;
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+/* ============================================================================
+   Toolbar (toolbar guide) — separadores visibles incluso en forced-colors
+   ============================================================================ */
+.viewer-toolbar-sep {
+  display: inline-block;
+  align-self: stretch;
+  margin-block: 0.25rem;
+  border-inline-start: 2px solid var(--border-subtle);
+}
+
+@media (forced-colors: active) {
+  .viewer-toolbar-sep {
+    border-inline-start-color: ButtonText;
+  }
+}
+
+/* ============================================================================
+   Tabs (tabs guide) — una sola fila scrollable, borde por ::after (WCAG 1.4.1)
+   ============================================================================ */
+.mobile-tablist,
+.studio-tablist {
+  display: flex;
+  overflow-x: auto;
+  scrollbar-width: none;
+  scroll-snap-type: inline proximity;
+  border-block-end: 2px solid var(--border-subtle);
+  gap: 0.25rem;
+}
+
+.mobile-tab,
+.studio-tab {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex: none;
+  scroll-snap-align: start;
+  min-block-size: var(--target-min);
+  padding: 0.625rem 1rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+}
+
+.mobile-tab[aria-selected="true"],
+.studio-tab[aria-selected="true"] {
+  color: var(--accent-primary);
+}
+
+.mobile-tab[aria-selected="true"]::after,
+.studio-tab[aria-selected="true"]::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0 0;
+  border-block-end: 4px solid var(--accent-primary);
+}
+
+@media (forced-colors: active) {
+  .mobile-tab[aria-selected="true"]::after,
+  .studio-tab[aria-selected="true"]::after {
+    border-block-end-color: Highlight;
+  }
+}
+
+/* ============================================================================
+   Responsive Table (responsive-table guide) — Sticky + @container stacked cards
+   ============================================================================ */
+.table-wrapper {
+  overflow: auto;
+  max-inline-size: 100%;
+  container-type: inline-size;
+  border: 2px solid var(--border-subtle);
+  border-radius: 0.75rem;
+  background-color: var(--bg-surface);
+}
+
+.comparison-table {
+  inline-size: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  text-align: start;
+}
+
+.comparison-table caption {
+  text-align: start;
+  padding: 0.875rem 1rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  background-color: var(--bg-surface-muted);
+  border-block-end: 1px solid var(--border-subtle);
+}
+
+.comparison-table thead {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 2;
+}
+
+.comparison-table thead th {
+  background-color: var(--bg-surface-muted);
+  color: var(--text-primary);
+  font-weight: 700;
+  padding: 0.875rem 1rem;
+  border-block-end: 2px solid var(--border-subtle);
+}
+
+.comparison-table tbody th {
+  position: sticky;
+  inset-inline-start: 0;
+  z-index: 1;
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  font-weight: 700;
+  padding: 0.875rem 1rem;
+  border-block-end: 1px solid var(--border-subtle);
+  vertical-align: top;
+}
+
+.comparison-table tbody td {
+  padding: 0.875rem 1rem;
+  color: var(--text-secondary);
+  border-block-end: 1px solid var(--border-subtle);
+  vertical-align: top;
+}
+
+@container (width < 600px) {
+  .comparison-table,
+  .comparison-table thead,
+  .comparison-table tbody,
+  .comparison-table tr,
+  .comparison-table th,
+  .comparison-table td {
+    display: block;
+  }
+
+  .comparison-table thead {
+    display: none;
+  }
+
+  .comparison-table tbody tr {
+    margin: 0.75rem;
+    border: 2px solid var(--border-subtle);
+    border-radius: 0.75rem;
+    overflow: hidden;
+    background-color: var(--bg-surface);
+  }
+
+  .comparison-table tbody th {
+    position: sticky;
+    inset-block-start: 0;
+    z-index: 2;
+    background-color: var(--bg-surface-muted);
+    border-block-end: 1px solid var(--border-subtle);
+  }
+
+  .comparison-table tbody td {
+    border-block-end: 1px solid var(--border-subtle);
+  }
+
+  .comparison-table tbody td:last-child {
+    border-block-end: 0;
+  }
+
+  .comparison-table tbody td:nth-child(2)::before {
+    content: var(--label-2) ": ";
+    display: block;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-block-end: 0.25rem;
+  }
+
+  .comparison-table tbody td:nth-child(3)::before {
+    content: var(--label-3) ": ";
+    display: block;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-block-end: 0.25rem;
+  }
+}
+
+/* ============================================================================
+   Visual Toast (persistent-toast-notifications guide) — popover="manual"
+   ============================================================================ */
+.visual-toast-popover {
+  inset: auto 1rem 1rem auto;
+  margin: 0;
+  padding: 0.875rem 1rem;
+  max-inline-size: min(26rem, calc(100dvw - 2rem));
+  border-radius: 0.75rem;
+  border: 2px solid var(--accent-primary);
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  box-shadow: 0 14px 32px rgb(15 23 42 / 0.2);
+}
+
+.visual-toast-popover:is(:popover-open, .\:popover-open) {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+@supports not selector(:popover-open) {
+  [popover]:not(.\:popover-open) {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .visual-toast-popover {
+    transition: opacity 0.2s ease, transform 0.2s ease;
+    transition-behavior: allow-discrete;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .visual-toast-popover {
+    transition: none;
+  }
+}
+
+/* Hotspots accesibles dentro de <model-viewer> */
+.mv-hotspot {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-inline-size: 2.25rem;
+  min-block-size: 2.25rem;
+  padding: 0.25rem 0.625rem;
+  border-radius: 9999px;
+  border: 2px solid #ffffff;
+  background-color: #0f172a;
+  color: #ffffff;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  box-shadow: 0 4px 12px rgb(15 23 42 / 0.32);
+  cursor: pointer;
+}
+
+.mv-hotspot[aria-pressed="true"] {
+  background-color: var(--accent-primary);
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+model-viewer {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+  background-color: var(--viewer-bg);
+  --poster-color: var(--viewer-bg);
+}

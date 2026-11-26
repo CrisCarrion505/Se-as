@@ -1,0 +1,473 @@
+[
+  {
+    "id": "hola",
+    "term": "Hola",
+    "category": "aula",
+    "kidDefinition": "Saludo visual amigable para empezar la clase o saludar a tu docente y compañeros.",
+    "plainDefinition": "Saludo inicial de cortesía en comunicación visual. Permite iniciar una interacción respetuosa sin necesidad de voz ni sonido.",
+    "exampleInScene": "Úsalo al abrir el aula digital o en el Tablero de Comunicación CAA antes de compartir una observación.",
+    "pictogramUrl": "/pictograms/hola.svg",
+    "pictogramAlt": "Pictograma de una mano abierta saludando con líneas de movimiento",
+    "pictogramLicense": "CC0 1.0 (Grupo 2 ESPE — compatible con ARASAAC CC BY-NC-SA)",
+    "signGuide": {
+      "handshape": "Mano abierta con dedos juntos o ligeramente separados",
+      "handshapeIcon": "wave",
+      "location": "Cerca de la sien o a la altura del hombro",
+      "movement": "Desplazamiento suave hacia afuera o balanceo corto con la palma visible",
+      "facialExpression": "Sonrisa natural y contacto visual atento",
+      "fingerspellingWord": "HOLA",
+      "kidTip": "Mira a tu compañero, sonríe y mueve tu mano abierta con suavidad."
+    },
+    "signModel3D": {
+      "modelUrl": "/models/signs/sena-hola.glb",
+      "posterUrl": "/posters/signs/sena-hola.svg",
+      "altText": "Modelo 3D animado de una mano abierta realizando un saludo suave de lado a lado con arco visual de movimiento.",
+      "animationName": "sign_loop",
+      "twoHands": false,
+      "defaultOrbit": "12deg 80deg 115%",
+      "handLegend": "Mano abierta con palma visible y balanceo amigable."
+    },
+    "lsecVideo": {
+      "status": "pendiente_validacion_ueec",
+      "reviewerNote": "Seña cotidiana de aula para grabar y validar con docentes sordos e intérpretes de la UEEC."
+    }
+  },
+  {
+    "id": "pregunta",
+    "term": "Pregunta",
+    "category": "aula",
+    "kidDefinition": "Sirve para avisar que tienes una duda o quieres saber más sobre un fósil o seña.",
+    "plainDefinition": "Señal comunicativa para solicitar una explicación, aclarar un concepto científico o pedir turno de participación en clase.",
+    "exampleInScene": "Úsala cuando observes un punto 3D que quieras comentar con tu docente.",
+    "pictogramUrl": "/pictograms/pregunta.svg",
+    "pictogramAlt": "Pictograma de un signo de interrogación grande de alto contraste",
+    "pictogramLicense": "CC0 1.0 (Grupo 2 ESPE — compatible con ARASAAC CC BY-NC-SA)",
+    "signGuide": {
+      "handshape": "Dedo índice extendido (y luego ligeramente curvado)",
+      "handshapeIcon": "point",
+      "location": "Frente al pecho o a la altura del hombro",
+      "movement": "Trazar una pequeña curva hacia adelante como un signo de pregunta",
+      "facialExpression": "Cejas ligeramente fruncidas o levantadas con gesto de curiosidad",
+      "fingerspellingWord": "PREGUNTA",
+      "kidTip": "Tu cara también habla: pon gesto de curiosidad mientras haces la seña."
+    },
+    "signModel3D": {
+      "modelUrl": "/models/signs/sena-pregunta.glb",
+      "posterUrl": "/posters/signs/sena-pregunta.svg",
+      "altText": "Modelo 3D animado de una mano cuyo dedo índice pasa de extendido a curvado en gancho avanzando suavemente.",
+      "animationName": "sign_loop",
+      "twoHands": false,
+      "defaultOrbit": "28deg 78deg 115%",
+      "handLegend": "Observa de lado cómo el dedo índice se curva en gancho."
+    },
+    "lsecVideo": {
+      "status": "pendiente_validacion_ueec",
+      "reviewerNote": "Confirmar variante regional LSEC (Latacunga / Cotopaxi) junto a la UEEC."
+    }
+  },
+  {
+    "id": "entendi",
+    "term": "Entendí",
+    "category": "aula",
+    "kidDefinition": "Indica que ya comprendiste la idea y estás listo para seguir explorando.",
+    "plainDefinition": "Retroalimentación visual rápida para confirmar comprensión en el aula multigrado sin requerir respuesta oral.",
+    "exampleInScene": "Puedes mostrarla en el Tablero CAA después de resolver un reto visual.",
+    "pictogramUrl": "/pictograms/entendi.svg",
+    "pictogramAlt": "Pictograma de marca de verificación verde dentro de un círculo",
+    "pictogramLicense": "CC0 1.0 (Grupo 2 ESPE — compatible con ARASAAC CC BY-NC-SA)",
+    "signGuide": {
+      "handshape": "Mano cerrada que abre el índice (o gesto afirmativo claro)",
+      "handshapeIcon": "ok",
+      "location": "Cerca de la frente / sien",
+      "movement": "Pequeño movimiento claro acompañado de asentimiento suave con la cabeza",
+      "facialExpression": "Expresión relajada y afirmativa (asentir con la cabeza)",
+      "fingerspellingWord": "ENTENDI",
+      "kidTip": "Asiente con la cabeza mientras señalas cerca de tu frente."
+    },
+    "signModel3D": {
+      "modelUrl": "/models/signs/sena-entendi.glb",
+      "posterUrl": "/posters/signs/sena-entendi.svg",
+      "altText": "Modelo 3D animado de una mano que abre el dedo índice hacia arriba con gesto afirmativo.",
+      "animationName": "sign_loop",
+      "twoHands": false,
+      "defaultOrbit": "22deg 78deg 115%",
+      "handLegend": "El dedo índice se abre con claridad acompañando el gesto afirmativo."
+    },
+    "lsecVideo": {
+      "status": "pendiente_validacion_ueec",
+      "reviewerNote": "Validar ejecución exacta en LSEC con docentes de la UEEC."
+    }
+  },
+  {
+    "id": "otra-vez",
+    "term": "Otra vez / Repetir",
+    "category": "aula",
+    "kidDefinition": "Pide ver una seña, video o explicación una vez más y con calma.",
+    "plainDefinition": "Seña esencial para el ritmo propio de aprendizaje: permite solicitar repetición de una explicación o de un deletreo dactilológico.",
+    "exampleInScene": "Úsala junto al botón «0.75x (lento)» y «Repetir bucle» en el reproductor LSEC.",
+    "pictogramUrl": "/pictograms/otra-vez.svg",
+    "pictogramAlt": "Pictograma de flecha circular de repetición",
+    "pictogramLicense": "CC0 1.0 (Grupo 2 ESPE — compatible con ARASAAC CC BY-NC-SA)",
+    "signGuide": {
+      "handshape": "Mano dominante en curva sobre palma abierta de apoyo",
+      "handshapeIcon": "cup",
+      "location": "Frente al pecho",
+      "movement": "Arco repetido que vuelve a tocar la palma base",
+      "facialExpression": "Cejas ligeramente elevadas en gesto de solicitud amable",
+      "fingerspellingWord": "REPETIR",
+      "kidTip": "Siempre puedes pedir «otra vez»: aprender con calma es súper bueno."
+    },
+    "signModel3D": {
+      "modelUrl": "/models/signs/sena-otra-vez.glb",
+      "posterUrl": "/posters/signs/sena-otra-vez.svg",
+      "altText": "Modelo 3D animado con dos manos: la mano dominante en curva traza un arco repetido sobre la palma abierta de apoyo.",
+      "animationName": "sign_loop",
+      "twoHands": true,
+      "defaultOrbit": "20deg 72deg 122%",
+      "handLegend": "Puño verde (mano dominante en curva) haciendo arco sobre puño azul (palma de apoyo)."
+    },
+    "lsecVideo": {
+      "status": "pendiente_validacion_ueec",
+      "reviewerNote": "Pendiente de grabación y validación con colaboradores sordos de la UEEC."
+    }
+  },
+  {
+    "id": "ayuda",
+    "term": "Ayuda",
+    "category": "aula",
+    "kidDefinition": "Pide apoyo a tu docente, familia o compañero sin necesidad de hablar.",
+    "plainDefinition": "Seña de solicitud de acompañamiento pedagógico o técnico en clase y en casa.",
+    "exampleInScene": "Está siempre disponible en la fila rápida del Tablero de Comunicación CAA.",
+    "pictogramUrl": "/pictograms/ayuda.svg",
+    "pictogramAlt": "Pictograma de flecha ascendente sobre una base de apoyo",
+    "pictogramLicense": "CC0 1.0 (Grupo 2 ESPE — compatible con ARASAAC CC BY-NC-SA)",
+    "signGuide": {
+      "handshape": "Mano cerrada (pulgar arriba) apoyada sobre la palma abierta de la otra mano",
+      "handshapeIcon": "fist",
+      "location": "Frente al pecho",
+      "movement": "Elevar ambas manos juntas ligeramente hacia arriba y adelante",
+      "facialExpression": "Mirada dirigida a la persona con expresión abierta",
+      "fingerspellingWord": "AYUDA",
+      "kidTip": "Apoya una mano sobre la otra y súbelas juntas suavemente."
+    },
+    "signModel3D": {
+      "modelUrl": "/models/signs/sena-ayuda.glb",
+      "posterUrl": "/posters/signs/sena-ayuda.svg",
+      "altText": "Modelo 3D animado con dos manos: puño con pulgar arriba apoyado sobre la palma abierta elevándose juntas.",
+      "animationName": "sign_loop",
+      "twoHands": true,
+      "defaultOrbit": "24deg 75deg 122%",
+      "handLegend": "Puño verde (pulgar arriba) sube junto a la mano azul de apoyo."
+    },
+    "lsecVideo": {
+      "status": "pendiente_validacion_ueec",
+      "reviewerNote": "Pendiente de validación en LSEC con la UEEC."
+    }
+  },
+  {
+    "id": "fosil",
+    "term": "Fósil",
+    "category": "evolucion",
+    "kidDefinition": "Hueso o huella muy antigua que se guardó en la roca durante miles o millones de años.",
+    "plainDefinition": "Resto o huella de un ser vivo antiguo que se conservó en roca o sedimentos durante miles o millones de años. Es evidencia directa que los científicos miden y verifican.",
+    "exampleInScene": "Los cráneos de Australopithecus, Homo habilis y Homo neanderthalensis marcados con la insignia «Evidencia fósil».",
+    "relatedSpecimenId": "australopithecus-afarensis",
+    "pictogramUrl": "/pictograms/fosil.svg",
+    "pictogramAlt": "Pictograma de un fósil conservado en roca",
+    "pictogramLicense": "CC0 1.0 (Grupo 2 ESPE — compatible con ARASAAC CC BY-NC-SA)",
+    "signGuide": {
+      "handshape": "Mano en pinza / curva mostrando huella en piedra + deletreo F-O-S-I-L",
+      "handshapeIcon": "pinch",
+      "location": "Sobre la palma abierta (simulando la roca)",
+      "movement": "Apoyar suavemente mostrando una marca guardada; complementar con dactilología",
+      "facialExpression": "Expresión descriptiva mostrando antigüedad y cuidado",
+      "fingerspellingWord": "FOSIL",
+      "kidTip": "Piensa en un hueso guardado dentro de una piedra antigua; practica también deletrear F-O-S-I-L."
+    },
+    "signModel3D": {
+      "modelUrl": "/models/signs/sena-fosil.glb",
+      "posterUrl": "/posters/signs/sena-fosil.svg",
+      "altText": "Modelo 3D animado con dos manos: mano curva marcando una huella sobre la palma abierta que representa la roca.",
+      "animationName": "sign_loop",
+      "twoHands": true,
+      "defaultOrbit": "26deg 70deg 122%",
+      "handLegend": "Mano verde curva marcando huella fósil sobre la palma azul (roca)."
+    },
+    "lsecVideo": {
+      "status": "pendiente_validacion_ueec",
+      "reviewerNote": "Espacio reservado para clip en LSEC grabado y validado con docentes sordos e intérpretes de la UEEC."
+    }
+  },
+  {
+    "id": "reconstruccion",
+    "term": "Reconstrucción ilustrativa",
+    "category": "evolucion",
+    "kidDefinition": "Parte dibujada o completada con pistas científicas cuando falta un pedazo del fósil.",
+    "plainDefinition": "Parte de un modelo o dibujo que completa zonas faltantes usando pistas científicas. No es un hueso encontrado directamente y puede actualizarse si aparecen nuevos fósiles.",
+    "exampleInScene": "La sección gris en la base del cráneo de Australopithecus afarensis, señalada explícitamente para distinguirla del fósil.",
+    "relatedSpecimenId": "australopithecus-afarensis",
+    "pictogramUrl": "/pictograms/reconstruccion.svg",
+    "pictogramAlt": "Pictograma que divide un contorno sólido de fósil y un contorno punteado de reconstrucción",
+    "pictogramLicense": "CC0 1.0 (Grupo 2 ESPE — compatible con ARASAAC CC BY-NC-SA)",
+    "signGuide": {
+      "handshape": "Manos planas encajando piezas faltantes",
+      "handshapeIcon": "flat",
+      "location": "Espacio neutro frente al pecho",
+      "movement": "Unir y completar una forma en el aire como armando un rompecabezas",
+      "facialExpression": "Expresión atenta diferenciando lo real de lo completado",
+      "fingerspellingWord": "MODELO",
+      "kidTip": "Imagina completar la pieza que falta de un rompecabezas con pistas."
+    },
+    "signModel3D": {
+      "modelUrl": "/models/signs/sena-proyeccion.glb",
+      "posterUrl": "/posters/signs/sena-proyeccion.svg",
+      "altText": "Modelo 3D animado de mano plana desplazándose con precisión para señalar la forma completada.",
+      "animationName": "sign_loop",
+      "twoHands": false,
+      "defaultOrbit": "42deg 74deg 118%",
+      "handLegend": "Mano plana en movimiento controlado mostrando cómo se completa la forma."
+    },
+    "lsecVideo": {
+      "status": "pendiente_validacion_ueec",
+      "reviewerNote": "Pendiente de acuerdo léxico en LSEC con la UEEC (puede requerir seña descriptiva + dactilología)."
+    }
+  },
+  {
+    "id": "capacidad-craneal",
+    "term": "Capacidad craneal",
+    "category": "anatomia",
+    "kidDefinition": "El espacio dentro del cráneo donde está el cerebro. Sirve para comparar tamaños.",
+    "plainDefinition": "Medida del espacio interior del cráneo donde se aloja el cerebro, expresada en centímetros cúbicos (cm³). Ayuda a comparar especies, pero un mayor tamaño por sí solo no define superioridad.",
+    "exampleInScene": "Compara la bóveda craneal compacta (~430 cm³) de Australopithecus con la bóveda amplia (~1.450 cm³) de Homo neanderthalensis.",
+    "relatedSpecimenId": "homo-neanderthalensis",
+    "pictogramUrl": "/pictograms/capacidad-craneal.svg",
+    "pictogramAlt": "Pictograma de perfil craneal con flechas de medición interna",
+    "pictogramLicense": "CC0 1.0 (Grupo 2 ESPE — compatible con ARASAAC CC BY-NC-SA)",
+    "signGuide": {
+      "handshape": "Ambas manos en forma de copa rodeando la cabeza",
+      "handshapeIcon": "cup",
+      "location": "Alrededor de la parte superior de la cabeza (sin golpear)",
+      "movement": "Mostrar volumen pequeño o grande separando suavemente las manos",
+      "facialExpression": "Mejillas neutras o ligeramente infladas al indicar mayor volumen",
+      "fingerspellingWord": "CRANEO",
+      "kidTip": "Haz una forma redonda con tus dos manos alrededor de tu cabeza para comparar tamaño."
+    },
+    "signModel3D": {
+      "modelUrl": "/models/signs/sena-craneo.glb",
+      "posterUrl": "/posters/signs/sena-craneo.svg",
+      "altText": "Modelo 3D animado con dos manos en copa enfrentadas que se separan y acercan mostrando volumen craneal.",
+      "animationName": "sign_loop",
+      "twoHands": true,
+      "defaultOrbit": "18deg 76deg 126%",
+      "handLegend": "Dos manos en forma de copa midiendo el volumen interno del cráneo."
+    },
+    "lsecVideo": {
+      "status": "pendiente_validacion_ueec",
+      "reviewerNote": "Pendiente de validación en LSEC con docentes e intérpretes UEEC."
+    }
+  },
+  {
+    "id": "arco-supraorbital",
+    "term": "Arco supraorbital",
+    "category": "anatomia",
+    "kidDefinition": "Borde grueso de hueso justo encima de los ojos. Es muy notorio en los neandertales.",
+    "plainDefinition": "Borde o cresta de hueso ubicada justo encima de las cuencas de los ojos. En algunas especies fósiles, como Homo neanderthalensis, es grueso y muy visible.",
+    "exampleInScene": "Activa la vista «Frontal» o «Lateral» en Homo neanderthalensis y pulsa el punto 2 sobre las cejas óseas.",
+    "relatedSpecimenId": "homo-neanderthalensis",
+    "pictogramUrl": "/pictograms/arco-supraorbital.svg",
+    "pictogramAlt": "Pictograma que resalta el reborde óseo sobre ambas órbitas oculares",
+    "pictogramLicense": "CC0 1.0 (Grupo 2 ESPE — compatible con ARASAAC CC BY-NC-SA)",
+    "signGuide": {
+      "handshape": "Dedo índice o dedos juntos recorriendo la línea de las cejas",
+      "handshapeIcon": "point",
+      "location": "Justo sobre las cejas",
+      "movement": "Deslizar del centro hacia afuera marcando relieve sobresaliente",
+      "facialExpression": "Expresión descriptiva marcando volumen sobre las cejas",
+      "fingerspellingWord": "CEJA",
+      "kidTip": "Recorre con tu dedo encima de tus cejas para recordar dónde está este hueso."
+    },
+    "signModel3D": {
+      "modelUrl": "/models/signs/sena-ceja.glb",
+      "posterUrl": "/posters/signs/sena-ceja.svg",
+      "altText": "Modelo 3D animado de una mano con dedo índice recorriendo un arco de referencia sobre las cejas.",
+      "animationName": "sign_loop",
+      "twoHands": false,
+      "defaultOrbit": "12deg 78deg 118%",
+      "handLegend": "El dedo índice recorre el arco de referencia que representa las cejas óseas."
+    },
+    "lsecVideo": {
+      "status": "pendiente_validacion_ueec",
+      "reviewerNote": "Término técnico: definir clasificador visual en LSEC junto a colaboradores de la UEEC."
+    }
+  },
+  {
+    "id": "prognatismo",
+    "term": "Prognatismo facial",
+    "category": "anatomia",
+    "kidDefinition": "Cuando la mandíbula y la boca salen hacia adelante al mirar la cabeza de lado.",
+    "plainDefinition": "Rasgo anatómico en el que la mandíbula y la parte baja del rostro sobresalen hacia adelante. Es más marcado en homininos tempranos que en humanos modernos.",
+    "exampleInScene": "Observa la vista «Lateral» de Australopithecus afarensis para ver cómo su maxilar se proyecta hacia el frente.",
+    "relatedSpecimenId": "australopithecus-afarensis",
+    "pictogramUrl": "/pictograms/prognatismo.svg",
+    "pictogramAlt": "Pictograma de perfil facial con una línea vertical y flecha mostrando proyección del maxilar",
+    "pictogramLicense": "CC0 1.0 (Grupo 2 ESPE — compatible con ARASAAC CC BY-NC-SA)",
+    "signGuide": {
+      "handshape": "Mano plana frente a la mandíbula inferior",
+      "handshapeIcon": "flat",
+      "location": "Delante del mentón / mandíbula",
+      "movement": "Desplazar suavemente hacia adelante mostrando proyección facial",
+      "facialExpression": "Gesto descriptivo neutro señalando dirección frontal",
+      "fingerspellingWord": "ROSTRO",
+      "kidTip": "Pon tu mano frente a tu barbilla y muévela un poquito hacia adelante."
+    },
+    "signModel3D": {
+      "modelUrl": "/models/signs/sena-proyeccion.glb",
+      "posterUrl": "/posters/signs/sena-proyeccion.svg",
+      "altText": "Modelo 3D animado de mano plana avanzando hacia el frente para indicar la proyección de la mandíbula.",
+      "animationName": "sign_loop",
+      "twoHands": false,
+      "defaultOrbit": "58deg 78deg 118%",
+      "handLegend": "Gira a la vista de perfil para ver el desplazamiento frontal de la mano plana."
+    },
+    "lsecVideo": {
+      "status": "pendiente_validacion_ueec",
+      "reviewerNote": "Término anatómico: validar clasificador descriptivo LSEC con la UEEC."
+    }
+  },
+  {
+    "id": "bipedismo",
+    "term": "Bipedismo",
+    "category": "anatomia",
+    "kidDefinition": "Caminar derecho sobre dos pies. Así las manos quedan libres para usar herramientas y hacer señas.",
+    "plainDefinition": "Forma de desplazarse caminando erguido sobre dos pies. Se identifica en el registro fósil por la pelvis, las piernas y la posición centrada de la abertura bajo el cráneo (foramen magno).",
+    "exampleInScene": "Revisa el punto 3 en la base craneal de Australopithecus y la fila «Bipedismo» en la tabla comparativa.",
+    "relatedSpecimenId": "australopithecus-afarensis",
+    "pictogramUrl": "/pictograms/bipedismo.svg",
+    "pictogramAlt": "Pictograma de una persona caminando erguida sobre dos pies",
+    "pictogramLicense": "CC0 1.0 (Grupo 2 ESPE — compatible con ARASAAC CC BY-NC-SA)",
+    "signGuide": {
+      "handshape": "Dos dedos hacia abajo (índice y medio) como dos piernas",
+      "handshapeIcon": "two-fingers",
+      "location": "Sobre la palma abierta de la otra mano (el suelo)",
+      "movement": "Alternar los dos dedos simulando pasos erguidos hacia adelante",
+      "facialExpression": "Expresión clara mostrando equilibrio vertical",
+      "fingerspellingWord": "CAMINAR",
+      "kidTip": "Usa dos dedos como si fueran dos pies caminando derechitos sobre tu otra mano."
+    },
+    "signModel3D": {
+      "modelUrl": "/models/signs/sena-bipedismo.glb",
+      "posterUrl": "/posters/signs/sena-bipedismo.svg",
+      "altText": "Modelo 3D animado con dos manos: dos dedos (índice y medio) caminan dando pasos alternados sobre la palma abierta.",
+      "animationName": "sign_loop",
+      "twoHands": true,
+      "defaultOrbit": "45deg 72deg 124%",
+      "handLegend": "Dos dedos de la mano verde caminan sobre la palma azul (el suelo)."
+    },
+    "lsecVideo": {
+      "status": "pendiente_validacion_ueec",
+      "reviewerNote": "Pendiente de validación en LSEC con la UEEC."
+    }
+  },
+  {
+    "id": "herramienta-litica",
+    "term": "Herramienta lítica",
+    "category": "evolucion",
+    "kidDefinition": "Piedra golpeada con las manos para hacer puntas y bordes que sirven para cortar.",
+    "plainDefinition": "Objeto hecho de piedra que fue golpeado de forma intencional para crear filos o puntas. Muestra habilidades técnicas y uso libre de las manos.",
+    "exampleInScene": "Selecciona «Bifaz achelense» en el comparador y observa las caras facetadas talladas por ambos lados.",
+    "relatedSpecimenId": "herramienta-litica",
+    "pictogramUrl": "/pictograms/herramienta-litica.svg",
+    "pictogramAlt": "Pictograma de una herramienta de piedra tallada con forma almendrada",
+    "pictogramLicense": "CC0 1.0 (Grupo 2 ESPE — compatible con ARASAAC CC BY-NC-SA)",
+    "signGuide": {
+      "handshape": "Ambas manos cerradas suaves como sujetando dos piedras",
+      "handshapeIcon": "fist",
+      "location": "Frente al pecho",
+      "movement": "Simular dos golpes controlados de tallado (piedra contra piedra)",
+      "facialExpression": "Expresión de concentración y precisión manual",
+      "fingerspellingWord": "PIEDRA",
+      "kidTip": "Mueve tus manos como si tallaras una piedra con cuidado para darle forma."
+    },
+    "signModel3D": {
+      "modelUrl": "/models/signs/sena-herramienta.glb",
+      "posterUrl": "/posters/signs/sena-herramienta.svg",
+      "altText": "Modelo 3D animado con dos manos realizando el gesto de tallar una piedra con golpes controlados.",
+      "animationName": "sign_loop",
+      "twoHands": true,
+      "defaultOrbit": "22deg 74deg 126%",
+      "handLegend": "Mano azul sostiene la piedra y mano verde simula los golpes de tallado."
+    },
+    "lsecVideo": {
+      "status": "pendiente_validacion_ueec",
+      "reviewerNote": "Pendiente de validación en LSEC con la UEEC."
+    }
+  },
+  {
+    "id": "hominino",
+    "term": "Hominino",
+    "category": "evolucion",
+    "kidDefinition": "Grupo de nuestra familia evolutiva que camina en dos pies: humanos actuales y parientes fósiles.",
+    "plainDefinition": "Grupo evolutivo que incluye a los seres humanos actuales y a nuestros parientes fósiles extintos que caminaban en dos pies. Forman un árbol con varias ramas, no una fila única.",
+    "exampleInScene": "Explora el Módulo 2 «Árbol evolutivo» para ver todas las ramas de homininos.",
+    "relatedSpecimenId": "homo-sapiens",
+    "pictogramUrl": "/pictograms/hominino.svg",
+    "pictogramAlt": "Pictograma de un árbol ramificado con varios nodos evolutivos",
+    "pictogramLicense": "CC0 1.0 (Grupo 2 ESPE — compatible con ARASAAC CC BY-NC-SA)",
+    "signGuide": {
+      "handshape": "Mano abierta con dedos separados representando un árbol con ramas",
+      "handshapeIcon": "tree",
+      "location": "Antebrazo vertical frente al cuerpo",
+      "movement": "Abrir los dedos hacia arriba mostrando varias ramas que crecen juntas",
+      "facialExpression": "Expresión abierta mostrando diversidad de ramas",
+      "fingerspellingWord": "ARBOL",
+      "kidTip": "Abre tus cinco dedos hacia arriba como las ramas de un árbol."
+    },
+    "signModel3D": {
+      "modelUrl": "/models/signs/sena-arbol.glb",
+      "posterUrl": "/posters/signs/sena-arbol.svg",
+      "altText": "Modelo 3D animado de una mano vertical con los cinco dedos abiertos como las ramas de un árbol evolutivo.",
+      "animationName": "sign_loop",
+      "twoHands": false,
+      "defaultOrbit": "16deg 78deg 118%",
+      "handLegend": "Los cinco dedos abiertos hacia arriba representan múltiples ramas evolutivas."
+    },
+    "lsecVideo": {
+      "status": "pendiente_validacion_ueec",
+      "reviewerNote": "Pendiente de validación en LSEC con docentes de Ciencias Naturales e intérpretes UEEC."
+    }
+  },
+  {
+    "id": "evidencia-cientifica",
+    "term": "Evidencia científica",
+    "category": "evolucion",
+    "kidDefinition": "Pista real que podemos ver y medir (como un fósil o piedra tallada) para aprender ciencia.",
+    "plainDefinition": "Dato o prueba observable —como un fósil o una piedra tallada— que cualquier investigador puede revisar y medir para apoyar una explicación.",
+    "exampleInScene": "Las marcas de lascado en el bifaz y los rasgos óseos del cráneo son evidencias observables.",
+    "relatedSpecimenId": "herramienta-litica",
+    "pictogramUrl": "/pictograms/evidencia-cientifica.svg",
+    "pictogramAlt": "Pictograma de una lupa con una marca de verificación",
+    "pictogramLicense": "CC0 1.0 (Grupo 2 ESPE — compatible con ARASAAC CC BY-NC-SA)",
+    "signGuide": {
+      "handshape": "Dos dedos señalando desde los ojos hacia el objeto (observar con atención)",
+      "handshapeIcon": "two-fingers",
+      "location": "De los ojos hacia el frente",
+      "movement": "Dirigir la mirada y los dedos con precisión hacia un punto",
+      "facialExpression": "Mirada enfocada y curiosa de exploración",
+      "fingerspellingWord": "PISTA",
+      "kidTip": "Apunta desde tus ojos hacia el fósil: observar bien es el primer paso de la ciencia."
+    },
+    "signModel3D": {
+      "modelUrl": "/models/signs/sena-observar.glb",
+      "posterUrl": "/posters/signs/sena-observar.svg",
+      "altText": "Modelo 3D animado de mano con dos dedos en V apuntando hacia adelante como señal de observar con atención.",
+      "animationName": "sign_loop",
+      "twoHands": false,
+      "defaultOrbit": "40deg 74deg 118%",
+      "handLegend": "Dos dedos apuntan con precisión hacia adelante para representar la observación científica."
+    },
+    "lsecVideo": {
+      "status": "pendiente_validacion_ueec",
+      "reviewerNote": "Pendiente de validación en LSEC con la UEEC."
+    }
+  }
+]
