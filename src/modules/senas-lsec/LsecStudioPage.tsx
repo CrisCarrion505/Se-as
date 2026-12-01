@@ -15,6 +15,7 @@ import {
   RotateCcw,
   Sparkles,
   Type,
+  Video,
 } from 'lucide-react';
 import type {
   AacCard,
@@ -33,6 +34,7 @@ import {
 import { LsecVideoPlayer } from '../glosario/LsecVideoPlayer';
 import { AacBoard } from '../../components/aac/AacBoard';
 import { triggerHapticFeedback } from '../../utils/haptics';
+import { SignPracticeCamera } from '../../components/lsec/SignPracticeCamera';
 
 interface LsecStudioPageProps {
   terms: GlossaryTerm[];
@@ -45,7 +47,7 @@ interface LsecStudioPageProps {
   onPrivacyDialogOpenChange?: (open: boolean) => void;
 }
 
-type StudioTabId = 'vocabulario' | 'alfabeto' | 'practica' | 'caa';
+type StudioTabId = 'vocabulario' | 'alfabeto' | 'practica' | 'caa' | 'camara';
 
 const CATEGORY_TABS: Array<{ id: 'todas' | GlossaryCategory; label: string }> = [
   { id: 'todas', label: 'Todas las señas' },
@@ -242,6 +244,7 @@ export function LsecStudioPage({
               { id: 'alfabeto', label: '2. Alfabeto y Deletreo', Icon: Type },
               { id: 'practica', label: '3. Practicar Señas', Icon: Gamepad2 },
               { id: 'caa', label: '4. Hablar con Tarjetas (CAA)', Icon: MessageSquareHeart },
+              { id: 'camara', label: '5. Cámara y modelo 3D', Icon: Video },
             ] as const
           ).map(({ id, label, Icon }) => {
             const selected = activeTab === id;
@@ -847,6 +850,44 @@ export function LsecStudioPage({
               onOpenGlossaryTerm={onOpenGlossaryTerm}
               onNotify={onNotify}
             />
+          </section>
+        )}
+      </div>
+
+      {/* PANEL 5: PRÁCTICA GUIADA CON CÁMARA Y MODELO 3D */}
+      <div role="tabpanel" aria-labelledby="studio-tab-camara" hidden={activeTab !== 'camara'}>
+        {activeTab === 'camara' && activeTerm && (
+          <section className="space-y-4">
+            <div className="rounded-2xl border-2 border-[var(--border-subtle)] bg-[var(--bg-surface)] p-5 shadow-sm">
+              <h2 className="text-xl font-extrabold">Mira la seña y practica</h2>
+              <p className="mt-1 text-sm text-[var(--text-secondary)]">Elige una palabra. El modelo muestra la seña y puedes practicarla frente a la cámara.</p>
+              <label htmlFor="camera-practice-term" className="mt-4 block text-sm font-bold">Palabra para practicar</label>
+              <select
+                id="camera-practice-term"
+                value={activeTerm.id}
+                onChange={(event) => setSelectedTermId(event.target.value)}
+                className="mt-1 min-h-11 w-full max-w-md rounded-lg border-2 border-[var(--border-strong)] bg-[var(--bg-surface)] px-3 text-sm font-semibold"
+              >
+                {terms.map((term) => <option key={term.id} value={term.id}>{term.term}</option>)}
+              </select>
+            </div>
+            <div className="grid gap-4 lg:grid-cols-2 lg:items-start">
+              <SignPracticeCamera targetWord={activeTerm.term} instruction={`${activeTerm.signGuide.handshape}. ${activeTerm.signGuide.location}. ${activeTerm.signGuide.movement}`} />
+              <AccessibleSignViewer3D
+                title={`Seña: ${activeTerm.term}`}
+                subtitle={activeTerm.signGuide.kidTip}
+                modelUrl={activeTerm.signModel3D.modelUrl}
+                posterUrl={activeTerm.signModel3D.posterUrl}
+                altText={activeTerm.signModel3D.altText}
+                animationName={activeTerm.signModel3D.animationName}
+                defaultOrbit={activeTerm.signModel3D.defaultOrbit}
+                twoHands={activeTerm.signModel3D.twoHands}
+                handLegend={activeTerm.signModel3D.handLegend}
+                compact
+                onNotify={onNotify}
+                onPrivacyDialogOpenChange={onPrivacyDialogOpenChange}
+              />
+            </div>
           </section>
         )}
       </div>
